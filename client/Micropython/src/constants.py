@@ -1,0 +1,5 @@
+CONFIG_FILE="/config.json"
+CLIENT_INFO_OBJECT_NAME = "client_info"
+STA_CREDENT_OBJECT_NAME="sta_credentials"
+AP_CREDENT_OBJECT_NAME="ap_credentials"
+WS_API_URL = "ws://172.20.10.3:8000/ws"

@@ -1,0 +1,15 @@
+{
+    "client_info":{
+        "username":"ESP32",
+        "usercar":"Demo car",
+        "usercarnamber":"Demo Car number"
+    },
+    "sta_credentials":{
+        "sta_ssid":"iPhone GaRaGe",
+        "sta_password":"Sergo036@"
+    },
+    "ap_credentials":{
+        "ap_ssid":"GGG",
+        "ap_password":"1234567890"
+    }
+}
