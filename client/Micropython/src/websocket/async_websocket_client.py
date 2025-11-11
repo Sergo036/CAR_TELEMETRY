@@ -372,5 +372,6 @@ class AsyncWebSocketClient:
                     self.on_error(e)
                 else:
                     raise
+            
 
 ws = AsyncWebSocketClient()

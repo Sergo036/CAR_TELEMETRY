@@ -1,4 +1,7 @@
 CONFIG_FILE="/config.json"
+BLACK_BOX_FILE_NAME = "/BlackBox.csv"
+VERSION = "[Version 2025-11-10]"
+BLACK_BOX_HEADER = ["TIME","ID","GEOA","GEOB","ACCEL","ANGLE","SPEED"]
 CLIENT_INFO_OBJECT_NAME = "client_info"
 STA_CREDENT_OBJECT_NAME="sta_credentials"
 AP_CREDENT_OBJECT_NAME="ap_credentials"

@@ -12,6 +12,8 @@ ws.on_error = on_error
 
 async def _ws_connect():
     try:
+        print(f"Попытка подключения к websocket")
+        asyncio.sleep(.1)
         await ws.connect(WS_API_URL)
         await ws.run_forever()
         return True
@@ -24,7 +26,6 @@ async def _ws_connect():
     
 async def ws_start():
     ws_connected = False
-
     while not ws_connected:
         ws_connected = await _ws_connect()
         if not ws_connected:

@@ -23,7 +23,7 @@ def on_error(err):
 async def send_data():
      while ws.connected:
         await ws.send({
-            "device_id":"12345",
-            "data": cntrl.count
+            "device_id":cntrl.id,
+            "data": cntrl.msg
         })
-        await asyncio.sleep(.5)
+        await asyncio.sleep(2)
